@@ -1,6 +1,6 @@
 # Cross-References into 09-part-c-kernel-extension-specifications
 
-Patterns in other Parts that reference patterns in this directory (436 refs).
+Patterns in other Parts that reference patterns in this directory (437 refs).
 
 ## From 05-part-a-kernel-architecture-cluster
 
@@ -34,6 +34,7 @@ Patterns in other Parts that reference patterns in this directory (436 refs).
 | A.2 | builds_on | C.3.1 |
 | A.2.1 | builds_on | C.2.1 |
 | A.2.2 | builds_on | C.2.1 |
+| A.2.2 | coordinates_with | C.32.MWA |
 | A.2.5 | builds_on | C.3 |
 | A.2.6 | builds_on | C.3 |
 | A.2.6 | builds_on | C.2.1 |

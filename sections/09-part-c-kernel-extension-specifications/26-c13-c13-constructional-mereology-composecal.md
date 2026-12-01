@@ -6,7 +6,7 @@
 
 **Use this when.** Use this pattern after the direct relation patterns have identified the participants and relations that obtain, when you need a compact, inspectable account of how they assemble a whole, form a collection, distinguish an aspect, or delimit a measured portion. Reuse an existing ordinary account when it already supplies those facts and their construction rule; the notation is optional.
 
-**First useful move.** Name the object whose construction or delimitation you must explain; then name the participants, the direct relations that obtain, and the construction or delimitation rule. Choose `sum`, `set`, or `slice` as the shortest truthful construction narrative.
+**First useful move.** Start with the construction or delimitation the recipient needs explained. When its extent needs choosing, use the relation the question concerns. In an assembly, vary how the same parts are arranged or how a part is used in its enclosing whole. For a collection or a measured portion, consider how a change in membership or boundary would affect the answer. Follow the relevant relation as far as the conclusion or its required grounds depend on it (C.39.SA:4). Once the relevant participants and relations are established, state the construction or delimitation rule. Use `sum`, `set`, or `slice` where the notation helps.
 
 **What goes wrong if missed.** A readable component, belongs-to, or aspect statement may lack its construction account; or the opposite mistake occurs and a diagram, list, or `Γ_m` expression is treated as if it created a whole, a relation, or a holon.
 
@@ -47,7 +47,7 @@ A bare list of `ComponentOf`, collection-specific belongs-to, or `AspectOf` clai
 
 #### C.13:4.1 - Solution sketch
 
-Use the coarsest of three construction narratives that fits the object being described. In each case, write the shorthand only after the required facts are recoverable.
+Choose the form by the relation you need to explain. Use `sum` for an assembly, `set` for membership in a collection, and the appropriate `slice` for an aspect or a bounded portion. An installed pump can belong to a fleet and be a component of a skid. Each claim needs its own facts.
 
 | Form | Practical reading | Facts required before the trace is truthful | What the form does not establish |
 | --- | --- | --- | --- |
@@ -68,6 +68,8 @@ Do not add a fourth constructor merely to carry time, execution order, paralleli
 Use the portion profile of `slice` when the receiving work needs to inspect a `PortionOf` claim. First identify the portion x and whole y under A.14:5.1. State what delimits x within y, why they are the same kind of stuff or content, the extensive measure μ and its unit or declared conversion, and the conditions under which both identities and the relation hold. An amount alone leaves the particular portion unidentified. These facts support the ordinary sentence “x is a portion of y under this measure and boundary rule.”
 
 `Γ_m.slice(y, portionBoundary)` is optional shorthand for that account. Its second argument identifies the delimiting rule; it is not the aspect profile's facet argument. The result describes x and its already established PortionOf relation. For `ProperPortionOf`, also check `0 < μ(x) < μ(y)` under A.14:5.1; additivity alone does not establish it. For a joined portion, apply A.14's disjointness and admitted-join conditions before adding measures. A boundary, unit or measure change reopens the affected account; the direct identity rule decides whether the portion or whole continues.
+
+To infer a value for the whole from observations of its parts, say how the characteristic of the whole depends on those parts under the observation conditions. To obtain total mass by adding the portion masses directly, the portions must cover the whole without overlap and their masses must be comparable. A local temperature reading with its uncertainty can establish that a limit was exceeded at one spot at the time of measurement. To establish that the whole stayed below the limit, cover the unobserved material and times with observations or a justified bound. C.16 gives the measurement method for the chosen characteristic.
 
 In this constructed example, Billet-20 is an identified 20 kg stock. EndPortion-5 is the same material between its left end face and a specified cross-section inside that billet; its mass is 5 kg under the same measurement conditions. The account names both objects, those boundaries and the identity conditions of the stock and portion, so it supports `ProperPortionOf(EndPortion-5, Billet-20)` and the ratio 5/20 = 25%. An AspectOf or integrated ComponentOf claim requires its own relation grounds. If the indicated cross-section is unknown, “5 kg of Billet-20” gives an amount but leaves this particular portion unresolved. After physical separation, inspect the new boundaries and stock identity before carrying the earlier relation into the new state.
 
@@ -123,6 +125,8 @@ PumpSkid #7 is assembled from identified Pump, Motor, Baseframe, Manifold, enclo
 
 The shorthand `Γ_m.sum{Pump, Motor, Baseframe, Manifold, ...}` is truthful only with those facts beside it. It records an integrated-assembly construction; it does not make the relations obtain. The composition sustains skid-level boundary, interface, load-envelope, and operating characteristics not attributable to one constituent alone.
 
+A more detailed account can establish more about the same motor, such as the torque it can deliver. To compare two models of **skid performance**, use the same question about the skid in both. State how the model of the coupled parts predicts the whole's performance. Under B.5.MR:4.2 a strict refinement preserves the earlier assertions in every admissible configuration, admits at least one configuration, and rules out a previously possible performance answer.
+
 The same parts unconnected on a pallet do not form the skid. A bill of materials and drawing are epistemes about intended or possible assembly. They do not substitute for actual part relations, assembly, or identity. The same part set connected in a different assembly may constitute another whole.
 
 #### C.13:5.2 - Collection And Aspect
@@ -133,9 +137,9 @@ Reuse the filled Reactor-7 case in `A.14:5.3`: `Γ_m.slice(Reactor-7, thermal-bo
 
 #### C.13:5.3 - Episteme, Method, Work, And Discipline Holons
 
-A theory episteme may use C.13 only after C.2.1 identifies the episteme and a direct episteme-part or claim-composition pattern identifies the constituent entities, the part relations that obtain, and the assembly and reidentification rule. C.2.1 claim-graph content helps constitute the episteme but does not thereby supply a C.13 part predicate. For example, a definition, diagram or evidence item enters a `sum` trace only when a direct part predicate independently obtains; stating, showing or supporting the theory alone is insufficient. The trace then reports the claim-bearing assembly rather than creating it.
+A theory episteme may use C.13 only after C.2.1 identifies the episteme and the direct semantic-part rule in A.14 and any applicable claim-composition rule identify its constituents, their integration and the assembly and reidentification rule. When the question is what their grounds support together, use B.1.3:4. C.2.1 claim-graph content helps constitute the episteme but does not thereby supply a C.13 part predicate. For example, a definition, diagram or evidence item enters a `sum` trace only when a direct part predicate independently obtains; stating, showing or supporting the theory alone is insufficient. The trace then reports the claim-bearing assembly rather than creating it.
 
-A composite method may use C.13 after B.1.5 or another direct method-composition pattern identifies submethods, whole-forming relations, constraints, and the whole-method reidentification rule. A dated work occurrence may use C.13 only after the direct work-mereology owner identifies work parts and whole-forming relations. Step labels, a recipe, work-plan items, a WBS, co-occurrence, or common performer do not supply those facts.
+A composite Method may use C.13 after B.1.5 or its direct Method-composition pattern identifies submethods, whole-forming relations, constraints and the whole Method's reidentification rule. For the operational parts of a particular performance, A.15.1:4.1a and B.1.5.EW:4 ask what work was done through each constituent. For instance, an inspection Method can permit either checking a current calibration certificate or performing a new calibration. If the inspector checked an existing certificate, that check belonged to the inspection Work. Whether the earlier calibration itself belonged to a larger Work depends on how that work was constituted. A recipe, plan, work breakdown or common performer can help locate the performance. Establish the actual part relation from the work performed.
 
 A discipline may use C.13 only after C.20 and its direct relation owners identify the constituent entities required by the case, the whole-forming relations that obtain among them, and the discipline identity or reidentification rule. Do not infer parts from C.20 card positions or from objects merely associated with the discipline. For example, a practice, organization or canon item enters a `sum` trace only when a direct part predicate independently obtains.
 

@@ -4,7 +4,7 @@
 
 **Use this when.** An independently governed value has a settled durable name and public, Core-facing, durable, or cross-local reuse needs a reader-facing term row.
 
-**First useful move.** Point to the exact governed value, its kind, the pattern that defines or constrains it, one proposed row use, the selected Tech designation and any Plain designation needed for that use. Then apply F.14 at the row gate. If no durable row is needed, reuse the designation, alias, local expression or name already supplied for that value and stop.
+**First useful move.** Ask what a later reader will need to cite. If the reader needs a settled name, identify the governed value, its kind, the pattern that defines or constrains it, the intended citation use, the Tech designation and any Plain designation needed there. Apply F.14 to decide whether the reader needs a row. An existing designation, alias or local expression can settle the request.
 
 **Primary working object.** One C.2.1 `UnifiedTermRow` episteme whose exact EntityOfConcern is the independently governed value. Its claim graph cites the separate F.18 naming-settlement episteme and selected designation expressions. Section 5.1 explains the identities and relations needed to recover this decision and distinguish the row from its publication.
 
@@ -63,7 +63,7 @@ The practical problem is to make one durable naming decision recoverable without
 
 Recover the naming objects needed for the declared reuse, then constitute a row only when its separate gate is met:
 
-1. **Recover the value.** Identify one exact already-governed value or relation, its kind, the pattern that defines or constrains it, its identity or obtaining semantics, and one proposed use. Split a mixed candidate before naming.
+1. **Recover the value.** Start with what the reader will identify by citing this name. Trace it to the governed value or relation, its kind, the pattern that defines or constrains it, and what makes it the same value or establishes that the relation holds. Separate values that need independent naming decisions. A whole with several constituents, or a relation with several participants, can itself be the one value to name. Which change would affect what the reader is naming while leaving the names of its constituents intact?
 2. **Apply the anti-explosion gate.** Use F.14 to establish what the receiving use needs before minting a card, cell, row or family. Reuse an adequate local expression, existing designation, alias or admitted row directly. A stronger object needs a contribution that those adequate treatments do not supply.
 3. **Settle only the durable name that is needed.** If one expression remains unresolved, use F.8. If a durable naming settlement is justified, F.18 constitutes one C.2.1 NameCard and selects the Tech designation and any Plain designation needed for a stated didactic use. The card creates neither the value nor its kind and does not require a cell or row.
 4. **Address a local sense only when useful.** Create one `SchemeSenseCell` only when the exact local expression and sense claim need a stable address under an effective by-value `ReferenceScheme`. Cite a selected bounded-model-use Structure only when its organization changes this naming use. The cell does not require a NameCard or row.
@@ -160,7 +160,7 @@ The claim graph cites the separate NameCard and the governed value's kind, locat
 
 The row, card, designations, governed value, external row reference, and `UTSRowId` designator remain distinct; `UnificationThreadId`, `Block`, and `RowEditionId` are navigation or edition designators rather than additional identity discriminators.
 
-If a later row episteme revises, refines, or supersedes an earlier one, an independently obtaining C.2.1 `EpistemeEditionRelation(earlierRowEpisteme, laterRowEpisteme)` carries historical continuation. Stable row spelling, id, table position, shared carrier, or later publication establishes no such relation. A `CurrentnessCondition` is row claim content; it is not the edition relation and does not make itself true.
+To establish historical continuation between two row epistemes, test C.2.1's `EpistemeEditionRelation(earlierRowEpisteme, laterRowEpisteme)`. An independently established refinement or supersession claim does not by itself supply that continuity. Stable row spelling, id, table position, shared carrier, or later publication establishes no such relation. A `CurrentnessCondition` is row claim content; it is not the edition relation and does not make itself true.
 
 When a selected row edition must be made available, E.24.PUB supplies `PublicationExpressionRelation(selectedRowEdition, expression, boundedUseDeclaration)`, `PublicationExpressionBearingRelation(carrier, expression)` and `EpistemePublicationRelation(selectedRowEdition, audienceDeclaration, boundedUseDeclaration, expression, carrier)`.
 
@@ -301,23 +301,23 @@ Create two rows, one for each independently governed local reviewer kind. If a n
 
 #### F.17:12.2 - Status label looks like a system-role-kind name
 
-A team proposes `BlockedReviewer` as a public label. F.17 does not accept it as a row until the two governed values are separated. `ReviewerSystemRole` is a local system-role kind; `blocked` is a status-family or status-window value. The sheet may record one system-role-kind row and one status row, with a note that a local UI may render their labels together. The table creates neither a `BlockedReviewerSystemRole` kind nor an assignment. If either exact row edition must later be made available, use a separate E.24.PUB publication package.
+A team proposes `BlockedReviewer` as a public label. In its local UI the label combines the kind `ReviewerSystemRole` with a status that can change while the role assignment continues. A reader who needs the role-kind name can use its row. A reader who needs the status uses the status-family or status-window value. The sheet may cite both settled names with a note about their joint display. If another practice independently governs a status for a particular reviewer assignment, a row can name that status when reuse calls for it. To tell whether the assignment was blocked yesterday, consult the applicable status rule and evidence for that assignment and time. Use E.24.PUB when an exact row edition must be made available.
 
 #### F.17:12.2a - *Learning* is an anti-row and split prompt
 
 A DPF or dashboard proposes one public `Learning` row, perhaps with `LearningProgress` as its value. Apply `E.10.LRN` first. Teaching or practice Work, a holder's capability, a fitted model edition, an inference result, acquired information, a representation relation, cultural change, and a course or other product are independently governed values and claims. Performance, capability evidence, information gain, model fit, prediction error, compression, and representation change are likewise different progress coordinates; shared spelling does not make them one governed value, one `SchemeSenseCell`, or an F.9 Bridge.
 
-F.17 therefore creates no umbrella `Learning` or `LearningProgress` row. If one recovered value later needs a durable public designation, apply F.14 and F.18 to that exact value and create at most one row for its admitted use; another recovered value receives another row only under its own gate. When the direct claim is already readable or durable reuse is absent, stop with no UTS row.
+F.17 therefore creates no umbrella `Learning` or `LearningProgress` row. If one recovered value later needs a durable public designation, apply F.14 and F.18 to that exact value and create at most one row for its admitted use; another recovered value receives another row only under its own gate. When the direct claim is already readable or durable reuse is absent, stop with no UTS row. For a question about what a participant can now do, recover the participant’s work and the assistance available for the action in question. To establish a change, compare what the same holder could actually do earlier and later on comparable tasks, with the relevant assistance available and used on each occasion. The cause of the change may remain open. To attribute it to teaching, establish the contribution of that teaching against what would otherwise have happened. Naming practice Work and capability on separate rows supplies no such evidence.
 
 #### F.17:12.3 - Relation and slot names become reusable
 
-An architecture pattern needs public names for `interfaceSlot`, `providedPort`, and `requiredPort`. The UTS row cites `A.6.5` for slot discipline, `A.6.RSIR` when the relation-signature-interface boundary is current, and `F.18` for durable names. The row does not treat a slot name as a component, system-role kind, assignment, or capability. If a project context uses `port` differently, keep the two local senses explicit. Cite an F.9 Bridge only when its direct predicate between the exact F.17 cells obtains; keep the proposed naming use and any reliance separate.
+An architecture pattern needs names for `interfaceSlot`, `providedPort` and `requiredPort`. Recover each governed meaning: the slot in the relation signature and what makes a port provided or required in this interface. Use an existing designation when it serves the receiving work. A name used once can stay local. When F.14 establishes a separate need for repeat public use, give the governed value its own row with the F.18 technical designation and a plain designation when useful. Keep other aliases with their source in the NameCard or lexicon. Cite A.6.5 for slot discipline, A.6.RSIR for the relation-signature-interface boundary and F.18:5.6 for the naming decision. A project may use `port` differently. Test any proposed cross-source Bridge under F.9 and justify its intended use separately.
 
 #### F.17:12.4 - Misleading evidence-role row
 
 A sheet has a row labelled `Evidence role`. Recover the governed object before choosing a name. For an episteme's evidence use, establish the direct relation under A.2.4 or its other subject rule; A.10 describes the evidence-provenance path and classifies the bounded reliance, and B.3 enters only for an actual named assurance claim.
 
-For dated evidence-producing Work, recover each precise performer's A.13 core, including the same obtaining assignment, and independently admit the Work under A.15.1. Add F.6 only when the row or receiving use needs precise assignment-bound attribution. A separately needed local-kind claim uses A.2 with C.3.
+For dated evidence-producing Work, identify the System or Systems credited with the contribution at the scale claimed under A.13, and independently admit the Work under A.15.1. To attribute a particular contribution under an assignment, apply F.6 using that performer's obtaining assignment. Use A.2 with C.3 for a separately needed local-kind claim.
 
 The UTS may expose selected names for these distinct values; it does not admit a generic evidence-role row that fuses them.
 
@@ -333,7 +333,7 @@ If either selected row edition must be made available, apply E.24.PUB separately
 
 A clinical publication proposes one row for `discharge` and `discharge-ready`. First separate the governed values. A patient-state classification uses A.19.SPR plus the clinical DPF pattern for its bearer, state frame, evidence, qualification window, and use. An accountable discharge decision remains a decision relation under the pattern that defines or tests that decision. A completed discharge is dated Work under A.15.1.
 
-If the naming use needs a row for a patient state, discharge decision or completed discharge, record that value separately. Connect rows only through relations established for the clinical use. A later publication operation uses E.24.PUB for each row edition that must be made available. One familiar label does not make state, decision, and Work interchangeable.
+If the naming use needs a row for a patient state, discharge decision or completed discharge, record that value separately. Connect rows only through relations established for the clinical use. For an audience that needs access, establish how it can obtain the selected row edition under E.24.PUB. An authorized entry in the audience’s register may supply that access upon admission. One familiar label does not make state, decision, and Work interchangeable.
 
 #### F.17:12.4c - Demonstrative walkthrough and bounded mantra
 
@@ -341,7 +341,7 @@ A.22.CGUS:4.4 permits a separate C.2.1 episteme that shows one traversal through
 
 Use *demonstrative walkthrough* as ordinary readable wording for a shown traversal when the sentence makes the exact slice clear. Keep *mantra* as bounded seminar or pattern-local recall wording when repetition and attention are the point. Neither expression creates a kind, episteme, scheme, cell, Bridge, row, or publication occurrence. `mantra move` remains E.10.MOVE Plain wording for an E.11.PUA practice-continuation description when such a description is shown; ordinary long and local mantras receive no F.17 row.
 
-If a later use needs a durable public name, first recover one exact slice episteme under C.2.1 from its claim content, the qualified CGUS it concerns, and its effective scheme. F.18 may then record one naming settlement and F.17 may record one row after the ordinary gate. A second cell and F.9 Bridge are justified only when another exact scheme-and-sense projection and a named current correspondence use both exist. Availability of any selected row edition still requires a separate exact E.24.PUB publication package.
+If a later use needs a durable public name, first recover one exact slice episteme under C.2.1 from its claim content, the qualified CGUS it concerns, and its effective scheme. F.18 may then record one naming settlement and F.17 may record one row after the ordinary gate. A second cell and F.9 Bridge are justified only when another exact scheme-and-sense projection and a named current correspondence use both exist. For a claim of availability, identify the E.24.PUB expression, carrier and audience access for the selected row edition. Admission through an authorized public register may already supply them. Follow any further issue requirements of the actual publication arrangement.
 
 #### F.17:12.4d - Bounded model-use structure public row
 
@@ -739,11 +739,11 @@ LocalSenseBasisRelationDescription.EpistemeViewpointConformanceRelation.FPFCore.
 
 Each row retains its C.2.1 episteme identity and refers separately to the governed value, naming decision and local sense. The displayed fields preserve the distinct designators, references and relation occurrences. When readers need access to a selected row edition, recover the E.24.PUB expression, bearing and publication occurrences outside the row; displaying this block alone does not establish them.
 
-#### F.17:12.4g - Make a settled row available only through a separate publication operation
+#### F.17:12.4g - Make a settled row available only through a separate publication operation?
 
-Do not perform an E.24.PUB publication operation on a placeholder. First require the governed value, its lexical classification, the reference scheme's selected name and permitted scope, and the intended reader use to pass F.18 and the ordinary F.17 row gate. If any input is unresolved, keep it as naming work rather than representing it as a current row.
+In a shared register, one authorized entry may both admit a term row under the naming rule and make it available to the group. If the register is private or a separate release is required, establish the additional access or issuance the audience needs.
 
-When availability is current, state how the selected row edition is available to its audience for the bounded use through an expression and carrier. E.24.PUB governs that claim at its required granularity; name reusable-form conformance only when it matters.
+For the settled row, establish the governed value, its lexical classification, the reference scheme's selected name and permitted scope, and the intended use under F.18 and the F.17 row gate. An unresolved input leaves naming work to do. For availability, establish under E.24.PUB how the selected edition reaches its audience through an expression and carrier. Identify conformance to a reusable form when the use relies on it.
 
 A NameCard, scheme-sense cell, basis relation, row reference, or E.24.PUB occurrence substitutes for none of those decisions. Keep predicate definition, actual use, basis analysis, naming settlement, row admission, and downstream availability separate.
 
@@ -994,6 +994,69 @@ SenseCell.ArchitecturalReference.FPFCore.2026-10-12:
 
 For example, *FPF Library Architectural Reference* and *Engineering Suite Architectural Reference* identify different explained wholes. An embedded *Method Engineering Principle Framework Architectural Reference* performs the same function for that framework. Whether the account is independently managed depends on its use and change boundary. Its title alone does not decide this. The row makes the designation recoverable, while E.24.PUB separately governs any publication of this row or a particular architectural reference.
 
+#### F.17:12.6 - Model-comparison direction and level rows
+
+Use these three rows to cite model refinement, its converse and the levels established by comparing models. B.5.MR gives the tests for the two model relations. The level row gives both directional readings of one order used in project documents and teaching.
+
+In the shared ReferenceScheme a model's completions satisfy its assertions. The inquiry and its interpretation determine the answer read from each completion, including probability claims when relevant. C refines A when at least one completion of C exists and every completion of C satisfies A under that interpretation. A is then an abstraction of C. Strictness requires an answer that A admits and C excludes. Within a chain established by this test, models with the same answers share a level for that inquiry. Models on different branches can give the same answer while imposing incompatible constraints.
+
+For each row, `UnificationThreadId` is `ModelComparisonDirections`, `GovernedValueKindRef` is `U.Kind` and `ReferenceScheme` has the value given above. The stable row designators are retained. `RowEditionId` for this edition is `2026-11-18`. Each sense cell gives its expression and local sense under the shared scheme.
+
+```text
+UTSRowId: UTS.ModelRefinement.2026-11-16
+GovernedValueRef: B.5.MR:4.2 refinement relation kind
+SubjectPatternLocator: B.5.MR:4.1–4.2
+UnifiedTechName: model refinement
+NameCardRef: NC-MODEL-REFINEMENT
+SenseCellRefs: SenseCell.ModelRefinement.2026-11-18
+RowRationale: retain the specification-theory designation while making feasibility, interpretation and the converse recoverable
+AdmissibleUse: cite C's feasible preservation of A for the named inquiry, including equality; use more concrete only with strictness
+BlockedUse: the name alone establishes neither higher empirical accuracy nor a strict difference
+CurrentnessCondition: reopen on changed predicate, interpretation, NameCard, cell or repeated confusion between refinement and accuracy
+
+SenseCell.ModelRefinement.2026-11-18:
+  LocalExpression: model refinement
+  LocalSenseClaim: C refines A for inquiry Q under interpretation I exactly when at least one completion of C exists and every completion of C satisfies A under I; strictness additionally excludes an answer of A distinguishable for Q
+
+UTSRowId: UTS.ModelAbstraction.2026-11-16
+GovernedValueRef: B.5.MR:4.2 abstraction relation kind
+SubjectPatternLocator: B.5.MR:4.2; B.5.MR:4.2.2
+UnifiedTechName: model abstraction
+NameCardRef: NC-MODEL-ABSTRACTION
+SenseCellRefs: SenseCell.ModelAbstraction.2026-11-18
+RowRationale: give the converse comparison a durable name while keeping model construction separate
+AdmissibleUse: cite A as an abstraction of C under the same inquiry and interpretation by establishing that C refines A
+BlockedUse: the name supplies no unique inverse construction and does not validate a wider empirical claim
+CurrentnessCondition: reopen on changed predicate, interpretation, NameCard, cell or confusion between the relation and omitted visible detail
+
+SenseCell.ModelAbstraction.2026-11-18:
+  LocalExpression: model abstraction
+  LocalSenseClaim: A is an abstraction of C for inquiry Q under interpretation I exactly when C refines A for Q under I. Calling A more abstract than C requires strictness for Q.
+
+UTSRowId: UTS.ModelAbstractionLevel.2026-11-16
+GovernedValueRef: B.5.MR:4.3 inquiry-relative level of model abstraction
+SubjectPatternLocator: B.5.MR:4.2–4.3
+UnifiedTechName: level of model abstraction
+NameCardRef: NC-MODEL-ABSTRACTION-LEVEL
+SenseCellRefs: SenseCell.ModelAbstractionLevel.2026-11-18, SenseCell.ModelRefinementLevel.2026-11-18
+RowRationale: name the ordered levels in both directions so the reader can identify which models are compared and what follows from the comparison
+AdmissibleUse: read L0 towards L4 as levels of model abstraction and L4 towards L0 as levels of model refinement in an established application chain. Use intermediate levels where the comparison warrants them.
+BlockedUse: a level name alone establishes neither preservation nor a strict difference for the inquiry
+CurrentnessCondition: reopen on changed comparison, NameCard, cell or repeated use as a global rank
+
+SenseCell.ModelAbstractionLevel.2026-11-18:
+  LocalExpression: level of model abstraction
+  LocalSenseClaim: level in an established refinement chain read towards a model that allows an answer the other model excludes for Q under I. Successive models with the same answers share a level for Q.
+
+SenseCell.ModelRefinementLevel.2026-11-18:
+  LocalExpression: level of model refinement
+  LocalSenseClaim: the same order read towards a model that excludes a previously admissible answer for Q under I. Successive models with the same answers share a level for Q.
+```
+
+For a source that says “level”, “scale” or “layer”, use these model rows when it compares models for one inquiry. Library.Reference:6.2.2 gives the companion F.17 rows for the composition of each kind of holon, functional layers, measurement scales and the scope kinds of USM. A Method stack can be read for both its functional organization and its constituent Methods where both relations are established. To recover the range of a speaker's “all” before choosing a row, use C.39.QR:4.1.1.
+
+The rows cite no F.9 Bridge: they make no correspondence claim between different local meanings. For a refinement claim, compare the models for the same inquiry and interpretation under B.5.MR. When a practitioner must choose a model, start from what its user will decide. Which alternatives must remain distinguishable at the composition scales that decision involves? Use C.39.SA to establish them. The rows supply names for reporting the result.
+
 ### F.17:12.5 - Bias-Annotation
 
 F.17 blocks table-bias: a row does not make the named object real, global, reusable, equivalent, or authoritative. It also blocks label-bias: the public name is a designation for a governed value, relation, slot, or local concept, not a substitute for the rules that define or constrain it, the scheme-based local-sense coordinate, Bridge, admissible-use statement, or currentness condition.
@@ -1069,11 +1132,11 @@ Compare the row with the lightweight lexical entry. Hold the term, target, use c
 
 Adding those statements to the lightweight rival closes that gap; a generated readable view of those same statements is an acceptable way to express the F.17 row. A different vocabulary or file format is not, by itself, an improvement or a second naming result.
 
-For an ordinary reader inspecting one term, select the explicit row because the decision and return are visible together. The trade-off is maintaining a truthful reader-facing projection instead of asking that reader to reconstruct it from linked lexical statements. When lexical tooling already produces that projection, keep it and avoid a second editable source.
+For a reader who needs the settled naming decision and its source together, use the explicit row. The trade-off is maintaining a truthful reader-facing projection instead of asking that reader to reconstruct it from linked lexical statements. When lexical tooling already produces that projection, keep it and avoid a second editable source.
 
 When morphology, translation, or machine lexicon exchange is the actual use, the core model and only its needed extensions may be the better carrier. No measured speed advantage, blanket cost superiority, or replacement of OntoLex is claimed.
 
-**Exact effect and countercases.** Steps 1–5 of section `4`, together with sections `6` and `14`, stop at ordinary wording, a local card, or a cell when no row is needed; steps 7–8 of section `4`, together with sections `5.1` and `7`, make the row's returns explicit and keep later publication separate.
+**Exact effect and countercases.** Steps 1–5 of section `4`, together with sections `6` and `14`, stop at ordinary wording, a local card, or a cell when no row is needed; steps 7–8 of section `4`, together with sections `5.1` and `7`, make the row's returns explicit and distinguish its admission from its availability to an audience. One authorized operation can establish both when the publication arrangement gives readers access on admission.
 
 The countercase in `12.2` prevents a state label from becoming a system-role kind, `12.4c` leaves ordinary mantra wording without rows, `12.4h` distinguishes a reusable structure kind from one selected instance, and `12.4i` returns the Reference name to its product-form rule without creating a product or lookup Work.
 

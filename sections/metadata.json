@@ -168,7 +168,8 @@
     "queries": [
       "Which other Systems may undergo a relevant change?",
       "Which path actually obtains and which remains modal?",
-      "What does the current account support, and which further discovery is worth obtaining?"
+      "What would establish that the list is complete or that none qualify?",
+      "What does the shared constraint cover?"
     ],
     "dependencies": {
       "builds_on": [
@@ -312,6 +313,7 @@
     "queries": [
       "Can this System do the required work?",
       "Which parts of this Method can the holder use with the available help?",
+      "Which work can we entrust to the holders together with the support available?",
       "Did ability, its support or the receiving demand change?"
     ],
     "dependencies": {
@@ -319,6 +321,9 @@
         "A.1",
         "C.2.1",
         "A.2.6"
+      ],
+      "coordinates_with": [
+        "C.32.MWA.PP"
       ],
       "informs": [
         "A.15",
@@ -415,7 +420,7 @@
       "task readiness"
     ],
     "queries": [
-      "Does this assignment satisfy this state condition throughout the relevant window?",
+      "When must this assignment or its state hold, and does the available evidence cover those times?",
       "Is the displayed status evidence about the relation, or the relation itself?",
       "How to track whether someone is ready and authorized to perform a task?",
       "How to define when a role is active, suspended, or expired?",
@@ -1397,7 +1402,7 @@
     "file": "sections/06-cluster-aiva-signature-stack-boundary-discipline-a6/11-a63cr-a63cr-conservativeretextualization-entityofconcern-preservin.md"
   },
   "A.6.3.RT": {
-    "title": "Representation-Scheme Transition: Change Representation of the Same EntityOfConcern",
+    "title": "Representation Transition: Change Representation of the Same EntityOfConcern",
     "status": "Stable",
     "keywords": [],
     "queries": [
@@ -1433,7 +1438,7 @@
         "A.21"
       ]
     },
-    "file": "sections/06-cluster-aiva-signature-stack-boundary-discipline-a6/12-a63rt-a63rt-representation-scheme-transition-change-representation.md"
+    "file": "sections/06-cluster-aiva-signature-stack-boundary-discipline-a6/12-a63rt-a63rt-representation-transition-change-representation-of-the.md"
   },
   "A.6.3.RT.OE": {
     "title": "Construct an Operative Expression",
@@ -1457,7 +1462,7 @@
         "C.2.8 and the subject Method"
       ]
     },
-    "file": "sections/06-cluster-aiva-signature-stack-boundary-discipline-a6/12-a63rt-a63rt-representation-scheme-transition-change-representation.md"
+    "file": "sections/06-cluster-aiva-signature-stack-boundary-discipline-a6/12-a63rt-a63rt-representation-transition-change-representation-of-the.md"
   },
   "A.6.3.NAR": {
     "title": "Structure-to-Narrative Rendering",
@@ -2648,6 +2653,7 @@
       "blocked readiness overread"
     ],
     "queries": [
+      "How do I design an admission criterion for these jobs?",
       "Is this intended work ready to start?",
       "What is missing before commitment to work entry?",
       "How do I keep readiness separate from permission, performed work, work plans, gates, resources, and evidence?"
@@ -3604,7 +3610,7 @@
     "status": "Stable",
     "keywords": [],
     "queries": [
-      "Which exact entity and decision are current?",
+      "Which system or proposed design does the decision concern?",
       "Which constituents are parts and which exact relations only cross the selected boundary?",
       "What direct result makes a use-relative inclusion or exclusion current?",
       "Does the joint organization itself require an A.22 structure?"
@@ -3695,6 +3701,7 @@
       "assurance hooks"
     ],
     "queries": [
+      "Which larger Methods, if any, include this known operation, and which only use a result it can supply?",
       "How do I combine methods?",
       "When is a step a submethod rather than a work part, plan item, or description node?",
       "Which part Methods stand in `methodPartOf`, and how do other whole-forming claims stop at A.6.RCD's lightest sufficient disposition?",
@@ -3721,6 +3728,7 @@
     "keywords": [],
     "queries": [
       "What larger work am I doing through this action?",
+      "Which actions formed this delivery?",
       "Why does an adequate isolated action fail in this combination?"
     ],
     "dependencies": {
@@ -3769,7 +3777,7 @@
     "queries": [
       "Which resource values and subjects support this total?",
       "Does the account count one contribution twice?",
-      "Which additional occurrence, policy-edition or provenance grounds does this use need?"
+      "How should future jobs account for a shared resource?"
     ],
     "dependencies": {
       "builds_on": [
@@ -3808,10 +3816,8 @@
     "status": "Stable",
     "keywords": [],
     "queries": [
-      "Which exact existing whole currently explains the claim?",
-      "Which separately governed facts defeat that explanation?",
-      "What exact new whole and admitted kind are proposed?",
-      "Does the complete recognition and reidentification basis pass, fail, or remain unknown?"
+      "Which changes can the same whole accommodate?",
+      "What would establish a transition, and what can we decide if its history is unknown?"
     ],
     "dependencies": {
       "builds_on": [
@@ -3870,12 +3876,7 @@
     "title": "Test the Proposed New Whole as a System",
     "status": "Stable",
     "keywords": [],
-    "queries": [
-      "Which exact candidate did B.2 identify for recognition?",
-      "Does that same individual pass complete A.1 and the direct U.System criterion?",
-      "Which additional result-system claims independently obtain?",
-      "Which component evidence remains applicable to the recognized result system?"
-    ],
+    "queries": [],
     "dependencies": {
       "builds_on": [
         "B.2",
@@ -3910,10 +3911,7 @@
     "title": "Meta-Holon Transition With Episteme Result",
     "status": "Stable",
     "keywords": [],
-    "queries": [
-      "Does this body of results constitute a new theory or knowledge whole?",
-      "Which source evidence still supports the resulting claims?"
-    ],
+    "queries": [],
     "dependencies": {
       "builds_on": [
         "A.1",
@@ -3981,9 +3979,8 @@
     "status": "Stable",
     "keywords": [],
     "queries": [
-      "What exact claim and use need assurance?",
-      "Which argument and results support it?",
-      "What remains unsupported and what reopens the conclusion?"
+      "What can this recipient rely on now?",
+      "Which differences must our criteria detect next time?"
     ],
     "dependencies": {
       "builds_on": [
@@ -4019,18 +4016,8 @@
   "B.3.3": {
     "title": "Assurance Subtypes & Levels",
     "status": "Stable",
-    "keywords": [
-      "use-qualified assurance",
-      "conceptual correspondence",
-      "verification",
-      "empirical validation",
-      "constructive support",
-      "assurance profile"
-    ],
-    "queries": [
-      "Does this evidence support the claim and use we rely on?",
-      "What does this assurance level establish, and under which profile?"
-    ],
+    "keywords": [],
+    "queries": [],
     "dependencies": {
       "builds_on": [
         "B.3"
@@ -4047,18 +4034,8 @@
   "B.3.4": {
     "title": "Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt",
     "status": "Stable",
-    "keywords": [
-      "evidence currentness",
-      "age",
-      "changed premise",
-      "qualification window",
-      "refresh",
-      "epistemic debt"
-    ],
-    "queries": [
-      "Can older evidence still support this unchanged use?",
-      "Which changed condition requires reconsideration, narrower use or a worthwhile refresh?"
-    ],
+    "keywords": [],
+    "queries": [],
     "dependencies": {
       "builds_on": [
         "B.3"
@@ -4091,11 +4068,7 @@
     "title": "Coordinate Repeated Adaptation (Canonical Evolution Loop)",
     "status": "Stable",
     "keywords": [],
-    "queries": [
-      "How do observations lead to a change that is actually used?",
-      "Did the subject change, or only its description?",
-      "What remains open after deployment?"
-    ],
+    "queries": [],
     "dependencies": {
       "builds_on": [
         "A.4",
@@ -4108,10 +4081,7 @@
     "title": "Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)",
     "status": "Stable",
     "keywords": [],
-    "queries": [
-      "Should this signal lead to intervention, inquiry or a requirement question?",
-      "What would justify choosing one route?"
-    ],
+    "queries": [],
     "dependencies": {
       "builds_on": [
         "A.16",
@@ -4295,6 +4265,13 @@
     },
     "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/31-b5fm-b5fm-construct-a-model-for-the-question.md"
   },
+  "B.5.MR": {
+    "title": "Compare Models by Refinement and Abstraction",
+    "status": "Stable",
+    "keywords": [],
+    "queries": [],
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/32-b5mr-b5mr-compare-models-by-refinement-and-abstraction.md"
+  },
   "B.5.TU": {
     "title": "Construct a Use of an Unfamiliar Theory",
     "status": "Stable",
@@ -4314,7 +4291,7 @@
         "A.15.9 for bounded help"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/32-b5tu-b5tu-construct-a-use-of-an-unfamiliar-theory.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/33-b5tu-b5tu-construct-a-use-of-an-unfamiliar-theory.md"
   },
   "B.5.TC": {
     "title": "Compare Theoretical Accounts for a Question",
@@ -4337,7 +4314,7 @@
         "C.11.DUA for worthwhile inquiry"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/33-b5tc-b5tc-compare-theoretical-accounts-for-a-question.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/34-b5tc-b5tc-compare-theoretical-accounts-for-a-question.md"
   },
   "B.5.QD": {
     "title": "Develop a Question from a Result or Construction",
@@ -4357,7 +4334,7 @@
         "E.10.INT and C.11.DUA for worthwhile inquiry"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/34-b5qd-b5qd-develop-a-question-from-a-result-or-construction.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/35-b5qd-b5qd-develop-a-question-from-a-result-or-construction.md"
   },
   "B.5.QD.CF": {
     "title": "Reformulate a Problem by Examining Its Conflicting Assumptions",
@@ -4374,7 +4351,7 @@
         "C.11.DUA and B.1.5.EW"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/34-b5qd-b5qd-develop-a-question-from-a-result-or-construction.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/35-b5qd-b5qd-develop-a-question-from-a-result-or-construction.md"
   },
   "B.5.1": {
     "title": "Coordinate Development States: Explore → Shape → Evidence → Operate",
@@ -4390,7 +4367,7 @@
         "B.5"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/36-b51-b51-coordinate-development-states-explore-shape-evidence-ope.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/37-b51-b51-coordinate-development-states-explore-shape-evidence-ope.md"
   },
   "B.5.2": {
     "title": "Generate and Compare Candidate Explanations (Abductive Loop)",
@@ -4414,7 +4391,7 @@
         "A.6.P"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/37-b52-b52-generate-and-compare-candidate-explanations-abductive-lo.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/38-b52-b52-generate-and-compare-candidate-explanations-abductive-lo.md"
   },
   "B.5.2.0": {
     "title": "Question Form for Entering Abduction (U.AbductivePrompt)",
@@ -4440,7 +4417,7 @@
         "B.5.2"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/38-b520-b520-question-form-for-entering-abduction-uabductiveprompt.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/39-b520-b520-question-form-for-entering-abduction-uabductiveprompt.md"
   },
   "B.5.2.1": {
     "title": "Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)",
@@ -4466,7 +4443,7 @@
         "G.5"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/39-b521-b521-instrument-abductive-hypothesis-generation-with-novelty.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/40-b521-b521-instrument-abductive-hypothesis-generation-with-novelty.md"
   },
   "B.5.3": {
     "title": "Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)",
@@ -4503,7 +4480,7 @@
         "F.9"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/40-b53-b53-interpret-domain-vocabulary-for-an-fpf-claim-domain-conc.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/41-b53-b53-interpret-domain-vocabulary-for-an-fpf-claim-domain-conc.md"
   },
   "B.5.4": {
     "title": "Recognize a Concept in a Situation",
@@ -4517,7 +4494,7 @@
         "C.29 and A.7.1"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/41-b54-b54-recognize-a-concept-in-a-situation.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/42-b54-b54-recognize-a-concept-in-a-situation.md"
   },
   "B.5.PI": {
     "title": "Initiate Inquiry from Work",
@@ -4538,14 +4515,14 @@
         "C.11.DUA and C.11.CRC for worthwhile continuation"
       ]
     },
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/42-b5pi-b5pi-initiate-inquiry-from-work.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/43-b5pi-b5pi-initiate-inquiry-from-work.md"
   },
   "B.5.SD": {
     "title": "Construct an Answer through Substantive Discussion",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/43-b5sd-b5sd-construct-an-answer-through-substantive-discussion.md"
+    "file": "sections/08-part-b-trans-disciplinary-reasoning-cluster/44-b5sd-b5sd-construct-an-answer-through-substantive-discussion.md"
   },
   "C.1": {
     "title": "Physical System State, Conservation, and Resource-Flow Calculus (Sys-CAL)",
@@ -4601,6 +4578,7 @@
       "provenance"
     ],
     "queries": [
+      "Which claims must be connected to warrant the conclusion the recipient needs?",
       "How do formality, claim scope, and warrant remain distinct when composing epistemes?",
       "How do mappings and epistemic changes affect their use?",
       "What is F-G-R?"
@@ -5012,6 +4990,7 @@
       "distinct-kind KindBridge"
     ],
     "queries": [
+      "What must count as one member for this use?",
       "What makes this the same kind?",
       "Is this candidate applicable before I judge it?",
       "Did the kind definition change, or only its locality, declaration, scheme, or slice?"
@@ -5500,6 +5479,7 @@
       "bounded later use"
     ],
     "queries": [
+      "Which quantity of the part or whole would settle this decision?",
       "How do I construct a measurement relation and find what an indication can resolve?",
       "How do I recover a complete measurement chain from a reading, score, rating, sensor indication, dashboard value, or claimed comparison?",
       "How do I distinguish emitted output, indication, actual subject state, measurement result, result episteme, diagnosis, criterion verdict, and decision?",
@@ -5681,7 +5661,7 @@
       "incomparability"
     ],
     "queries": [
-      "What is this bearer new relative to, and useful for which objective or must-criterion?",
+      "Which comparison would establish the novelty the recipient needs to judge? Does the decision also require evidence of usefulness or eligibility?",
       "When is a qualitative answer enough, and when does a quantified result need a declared corpus, Method, Scale, evidence, and uncertainty?",
       "When does learning wording go first to E.10.LRN, possibility-space change to C.18, or finite configuration comparison to C.11.CRC?"
     ],
@@ -5891,20 +5871,11 @@
   "C.20": {
     "title": "Composition of U.Discipline (Discipline-CAL)",
     "status": "Stable",
-    "keywords": [
-      "discipline construction",
-      "practice-and-knowledge whole",
-      "DisciplinePartOfRelation",
-      "exact constituents",
-      "whole-forming claims",
-      "assembly",
-      "reidentification",
-      "composition-grounded characteristic"
-    ],
+    "keywords": [],
     "queries": [
-      "When is an apparent field one durable discipline rather than a label or collection?",
-      "Which exact parts and obtaining relations form the whole?",
-      "What preserves or ends its identity through change?"
+      "What makes these practices and bodies of knowledge one field?",
+      "Which contributions does the field use from outside?",
+      "What would change the discipline itself?"
     ],
     "dependencies": {
       "builds_on": [
@@ -5970,9 +5941,9 @@
     "status": "Stable",
     "keywords": [],
     "queries": [
-      "When is a stable problem-side episteme ready for a selector-facing TaskSignature?",
-      "Which typed fields and unknowns belong in its exact edition?",
-      "How do I relate the problem-side episteme, TaskSignature, and receiving use without preselecting a method?"
+      "Which tasks must the selector distinguish?",
+      "Which fields can the performer know before selection?",
+      "When is a problem formulation ready for assignment?"
     ],
     "dependencies": {
       "builds_on": [
@@ -6046,9 +6017,9 @@
     "status": "Stable",
     "keywords": [],
     "queries": [
-      "How do I turn a messy signal into a reviewable ProblemCard episteme before P2W?",
-      "What makes a ProblemCard P2W-ready?",
-      "How do I keep actual PFR, evidence, gates, autonomy, archives, task typing, and method selection with their neighboring governors?"
+      "What do these signals establish?",
+      "Which next work can use this formulation?",
+      "What grounds a claim that the difficulty already exists?"
     ],
     "dependencies": {
       "builds_on": [
@@ -6275,21 +6246,11 @@
   "C.26.2": {
     "title": "Enacted Distributed State Evidence",
     "status": "Stable",
-    "keywords": [
-      "distributed-state evidence",
-      "coordinated work",
-      "enacted state",
-      "minimal state reading",
-      "evidence carrier",
-      "window",
-      "rival explanation",
-      "no group mind",
-      "report/export loss"
-    ],
+    "keywords": [],
     "queries": [
-      "When does coordinated work evidence a state no participant report carries?",
-      "How do I bound a distributed-state reading?",
-      "When is a survey or dashboard thinner than the enacted state?"
+      "What observation connects these participants' work?",
+      "What would distinguish coordination from parallel responses?",
+      "Which claim about the collective does the available evidence support?"
     ],
     "dependencies": {
       "builds_on": [
@@ -6497,9 +6458,8 @@
     "status": "Stable",
     "keywords": [],
     "queries": [
-      "How do I build a causal model from this working situation?",
-      "Which rival mechanism changes the proposed action?",
-      "Could recording or selection explain the apparent relation?"
+      "Which differences among parts could change this account of the whole?",
+      "Which observation or change would distinguish these explanations?"
     ],
     "dependencies": {
       "coordinates_with": [
@@ -6662,7 +6622,7 @@
     ],
     "queries": [
       "Which holon and actual or candidate structure are we reasoning about?",
-      "What is the next architecture move?",
+      "How does the organization of the whole account for the required result, and what would establish that it actually works this way?",
       "When does the question need description work or candidate synthesis?"
     ],
     "dependencies": {
@@ -6722,7 +6682,7 @@
       "specification use"
     ],
     "queries": [
-      "Which structures and sources does this architecture description cover?",
+      "What must this description let its recipients explain or decide, and which structures and sources does that require?",
       "Can these views be combined or reused for this architecture move?",
       "When must work return to a source or refresh the description?"
     ],
@@ -7193,8 +7153,8 @@
     ],
     "queries": [
       "Which architecture structure remains stable or improves over the declared scale window?",
-      "What evidence or no-probe reason supports the preference?",
-      "When does a local constraint justify an exception?"
+      "Which evidence or calculation supports the preference over this scale range, and whose costs or benefits are counted?",
+      "When do the terms already permit a departure, and who can approve an exception that still requires a decision?"
     ],
     "dependencies": {
       "builds_on": [
@@ -7241,7 +7201,7 @@
     ],
     "queries": [
       "How do I synthesize candidate architecture configurations before comparison?",
-      "Which selected structures and architecture characteristics change?",
+      "Which arrangement can supply the required functions together, and across which choices must it work?",
       "When should several practice structures go to C.32.MWA instead?"
     ],
     "dependencies": {
@@ -7454,7 +7414,7 @@
     "status": "Stable",
     "keywords": [],
     "queries": [
-      "Which architecture influences the candidate and which architecture is being changed?",
+      "What constrains the change, and which architecture could meet those conditions?",
       "Are acting System, system-role assignment, Work, and direct influence facts current or only provisional pressure?",
       "Which current C.32.ACS characteristic rows or C.25 Q-Bundle slots make the trade-off real?",
       "When is mirroring only a source cue rather than evidence of architecture adequacy?"
@@ -7718,7 +7678,7 @@
     ],
     "queries": [
       "How do I evaluate whether an architecture decision is adequate for a declared use?",
-      "Which weak coordinate should be repaired before developer work?",
+      "Can developers use these instructions together under the choices the decision leaves them, and what needs repair?",
       "Why does an ADR score not approve an architecture decision?"
     ],
     "dependencies": {
@@ -7984,6 +7944,13 @@
     "queries": [],
     "file": "sections/09-part-c-kernel-extension-specifications/94-c37cf-c37cf-compare-content-and-form-changes.md"
   },
+  "C.37.MM": {
+    "title": "Coordinate Related Models for Use and Handover",
+    "status": "Stable",
+    "keywords": [],
+    "queries": [],
+    "file": "sections/09-part-c-kernel-extension-specifications/95-c37mm-c37mm-coordinate-related-models-for-use-and-handover.md"
+  },
   "C.38": {
     "title": "Construct Comparable Ways to Obtain One Result",
     "status": "Stable",
@@ -8006,7 +7973,7 @@
         "and direct domain realization and assurance Methods"
       ]
     },
-    "file": "sections/09-part-c-kernel-extension-specifications/95-c38-c38-construct-comparable-ways-to-obtain-one-result.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/96-c38-c38-construct-comparable-ways-to-obtain-one-result.md"
   },
   "C.39": {
     "title": "Find and Develop a Way to Obtain a Result",
@@ -8025,21 +7992,35 @@
         "A.3.1 and A.3.2 govern stronger relation or Method claims. E.4.CM applies the general construction to framework authoring"
       ]
     },
-    "file": "sections/09-part-c-kernel-extension-specifications/96-c39-c39-find-and-develop-a-way-to-obtain-a-result.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/97-c39-c39-find-and-develop-a-way-to-obtain-a-result.md"
   },
   "C.39.QR": {
     "title": "Return Results to the Original Question",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/97-c39qr-c39qr-return-results-to-the-original-question.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/98-c39qr-c39qr-return-results-to-the-original-question.md"
   },
   "C.39.WA": {
     "title": "Develop an Account of the Whole Subject",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/98-c39wa-c39wa-develop-an-account-of-the-whole-subject.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/99-c39wa-c39wa-develop-an-account-of-the-whole-subject.md"
+  },
+  "C.39.GA": {
+    "title": "Restore a Missing General Argument",
+    "status": "Stable",
+    "keywords": [],
+    "queries": [],
+    "file": "sections/09-part-c-kernel-extension-specifications/100-c39ga-c39ga-restore-a-missing-general-argument.md"
+  },
+  "C.39.SA": {
+    "title": "Choose Composition Scales and Model Abstraction for the Task",
+    "status": "Stable",
+    "keywords": [],
+    "queries": [],
+    "file": "sections/09-part-c-kernel-extension-specifications/101-c39sa-c39sa-choose-composition-scales-and-model-abstraction-for-th.md"
   },
   "C.39.RO": {
     "title": "Turn a Construction into a Reusable Operation",
@@ -8058,42 +8039,42 @@
         "C.40 for further material development"
       ]
     },
-    "file": "sections/09-part-c-kernel-extension-specifications/99-c39ro-c39ro-turn-a-construction-into-a-reusable-operation.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/102-c39ro-c39ro-turn-a-construction-into-a-reusable-operation.md"
   },
   "C.39.MF": {
     "title": "Choose and Reopen a Method Development Focus",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/100-c39mf-c39mf-choose-and-reopen-a-method-development-focus.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/103-c39mf-c39mf-choose-and-reopen-a-method-development-focus.md"
   },
   "C.39.WI": {
     "title": "Discover Worthwhile Method Improvements",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/101-c39wi-c39wi-discover-worthwhile-method-improvements.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/104-c39wi-c39wi-discover-worthwhile-method-improvements.md"
   },
   "C.39.RP": {
     "title": "Organize a Repertoire for Method Development",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/102-c39rp-c39rp-organize-a-repertoire-for-method-development.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/105-c39rp-c39rp-organize-a-repertoire-for-method-development.md"
   },
   "C.39.RQ": {
     "title": "Construct Situated Method Requirements",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/103-c39rq-c39rq-construct-situated-method-requirements.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/106-c39rq-c39rq-construct-situated-method-requirements.md"
   },
   "C.39.MC": {
     "title": "Continue Method Development from Changed Conditions",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/104-c39mc-c39mc-continue-method-development-from-changed-conditions.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/107-c39mc-c39mc-continue-method-development-from-changed-conditions.md"
   },
   "C.40": {
     "title": "Develop Branching Search from Reusable Material",
@@ -8109,7 +8090,7 @@
         "and C.11 for local choice"
       ]
     },
-    "file": "sections/09-part-c-kernel-extension-specifications/105-c40-c40-develop-branching-search-from-reusable-material.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/108-c40-c40-develop-branching-search-from-reusable-material.md"
   },
   "C.40.CD": {
     "title": "Develop Problems and Ways of Solving Them Together",
@@ -8129,7 +8110,7 @@
         "C.11.DUA for worthwhile inquiry"
       ]
     },
-    "file": "sections/09-part-c-kernel-extension-specifications/106-c40cd-c40cd-develop-problems-and-ways-of-solving-them-together.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/109-c40cd-c40cd-develop-problems-and-ways-of-solving-them-together.md"
   },
   "C.40.CU": {
     "title": "Develop a Useful and Reproducible Use of a Construct",
@@ -8147,147 +8128,147 @@
         "B.1.5.RS and C.32"
       ]
     },
-    "file": "sections/09-part-c-kernel-extension-specifications/107-c40cu-c40cu-develop-a-useful-and-reproducible-use-of-a-construct.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/110-c40cu-c40cu-develop-a-useful-and-reproducible-use-of-a-construct.md"
   },
   "C.40.OCN": {
     "title": "Construct a Bounded Opportunity",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/108-c40ocn-c40ocn-construct-a-bounded-opportunity.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/111-c40ocn-c40ocn-construct-a-bounded-opportunity.md"
   },
   "C.40.OI": {
     "title": "Bound an Opportunity Inquiry",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/109-c40oi-c40oi-bound-an-opportunity-inquiry.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/112-c40oi-c40oi-bound-an-opportunity-inquiry.md"
   },
   "C.40.OC": {
     "title": "Characterize a Subject for a Possible Change",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/108-c40ocn-c40ocn-construct-a-bounded-opportunity.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/111-c40ocn-c40ocn-construct-a-bounded-opportunity.md"
   },
   "C.40.NU": {
     "title": "Search Neighboring Uses and Means",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/111-c40nu-c40nu-search-neighboring-uses-and-means.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/114-c40nu-c40nu-search-neighboring-uses-and-means.md"
   },
   "C.40.PC": {
     "title": "Construct a Worthwhile Problem and Proposed Contribution",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/112-c40pc-c40pc-construct-a-worthwhile-problem-and-proposed-contributi.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/115-c40pc-c40pc-construct-a-worthwhile-problem-and-proposed-contributi.md"
   },
   "C.40.DC": {
     "title": "Construct Directions with Support Configurations",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/113-c40dc-c40dc-construct-directions-with-support-configurations.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/116-c40dc-c40dc-construct-directions-with-support-configurations.md"
   },
   "C.40.JF": {
     "title": "Qualify Dependencies and Joint Reachability",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/114-c40jf-c40jf-qualify-dependencies-and-joint-reachability.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/117-c40jf-c40jf-qualify-dependencies-and-joint-reachability.md"
   },
   "C.40.OP": {
     "title": "Maintain Opportunities and Stepping Stones",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/115-c40op-c40op-maintain-opportunities-and-stepping-stones.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/118-c40op-c40op-maintain-opportunities-and-stepping-stones.md"
   },
   "C.40.RQ": {
     "title": "Requalify Changed Opportunities",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/116-c40rq-c40rq-requalify-changed-opportunities.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/119-c40rq-c40rq-requalify-changed-opportunities.md"
   },
   "C.40.OD": {
     "title": "Construct and Continue Open-Ended Development",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/117-c40od-c40od-construct-and-continue-open-ended-development.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/120-c40od-c40od-construct-and-continue-open-ended-development.md"
   },
   "C.40.JD": {
     "title": "Develop a Way, Its Holder and Its Provision Together",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/118-c40jd-c40jd-develop-a-way-its-holder-and-its-provision-together.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/121-c40jd-c40jd-develop-a-way-its-holder-and-its-provision-together.md"
   },
   "C.40.NP": {
     "title": "Continue from a Result to New Attainable Problems",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/119-c40np-c40np-continue-from-a-result-to-new-attainable-problems.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/122-c40np-c40np-continue-from-a-result-to-new-attainable-problems.md"
   },
   "C.41": {
     "title": "Select Checklist Questions for a Work Result",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/120-c41-c41-select-checklist-questions-for-a-work-result.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/123-c41-c41-select-checklist-questions-for-a-work-result.md"
   },
   "C.41.TF": {
     "title": "Construct a Checklist Template That Preserves Its Questions",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/121-c41tf-c41tf-construct-a-checklist-template-that-preserves-its-ques.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/124-c41tf-c41tf-construct-a-checklist-template-that-preserves-its-ques.md"
   },
   "C.41.OF": {
     "title": "Fit a Checklist to Its Occasion of Use",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/122-c41of-c41of-fit-a-checklist-to-its-occasion-of-use.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/125-c41of-c41of-fit-a-checklist-to-its-occasion-of-use.md"
   },
   "C.41.UA": {
     "title": "Use a Checklist to Answer Questions and Act on the Results",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/123-c41ua-c41ua-use-a-checklist-to-answer-questions-and-act-on-the-res.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/126-c41ua-c41ua-use-a-checklist-to-answer-questions-and-act-on-the-res.md"
   },
   "C.41.SR": {
     "title": "Reconcile Checklist Results Across Shared Work",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/124-c41sr-c41sr-reconcile-checklist-results-across-shared-work.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/127-c41sr-c41sr-reconcile-checklist-results-across-shared-work.md"
   },
   "C.41.QC": {
     "title": "Qualify Checklist Criteria and Checking Means",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/125-c41qc-c41qc-qualify-checklist-criteria-and-checking-means.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/128-c41qc-c41qc-qualify-checklist-criteria-and-checking-means.md"
   },
   "C.42": {
     "title": "Reduce Work While Preserving the Needed Result",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/126-c42-c42-reduce-work-while-preserving-the-needed-result.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/129-c42-c42-reduce-work-while-preserving-the-needed-result.md"
   },
   "C.43": {
     "title": "Connect Observation, Choice and Action in Control",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/127-c43-c43-connect-observation-choice-and-action-in-control.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/130-c43-c43-connect-observation-choice-and-action-in-control.md"
   },
   "C.36.P": {
     "title": "Clarify Cultural-Evolution Wording for a Claim or Action",
@@ -8315,7 +8296,7 @@
         "G.11"
       ]
     },
-    "file": "sections/09-part-c-kernel-extension-specifications/128-c36p-c36p-clarify-cultural-evolution-wording-for-a-claim-or-actio.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/131-c36p-c36p-clarify-cultural-evolution-wording-for-a-claim-or-actio.md"
   },
   "C.36.RP": {
     "title": "Sustain and Renew Shared Ways of Working",
@@ -8326,14 +8307,14 @@
       "Which understanding must remain with its receiver?",
       "How can a discovery become usable by other agents?"
     ],
-    "file": "sections/09-part-c-kernel-extension-specifications/129-c36rp-c36rp-sustain-and-renew-shared-ways-of-working.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/132-c36rp-c36rp-sustain-and-renew-shared-ways-of-working.md"
   },
   "C.36.MC": {
     "title": "Qualify and Develop a Method Culture",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/09-part-c-kernel-extension-specifications/130-c36mc-c36mc-qualify-and-develop-a-method-culture.md"
+    "file": "sections/09-part-c-kernel-extension-specifications/133-c36mc-c36mc-qualify-and-develop-a-method-culture.md"
   },
   "D.1": {
     "title": "Clarify an Ethical Claim's Value Basis (Value Plurality)",
@@ -8549,16 +8530,14 @@
       "BLP waiver"
     ],
     "queries": [
-      "Which rule takes precedence in this conflict?",
+      "Which rule governs this decision?",
+      "Who may settle this case or change the rule for future cases?",
       "Which autonomy and oversight profile is declared for these agent calls?",
       "What must a profile change or policy exception retain?"
     ],
     "dependencies": {
       "builds_on": [
         "E.2"
-      ],
-      "constrains": [
-        "All patterns and DRRs"
       ]
     },
     "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/04-e3-e3-principle-taxonomy-precedence-and-agent-autonomy-profiles.md"
@@ -8838,20 +8817,24 @@
     },
     "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/15-e52-e52-notational-independence.md"
   },
+  "E.5.2.L": {
+    "title": "Languages, Expressions and Interpretation",
+    "status": "Stable",
+    "keywords": [],
+    "queries": [],
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/16-e52l-e52l-languages-expressions-and-interpretation.md"
+  },
   "E.5.3": {
     "title": "Unidirectional Dependency between FPF Families",
     "status": "Stable",
     "keywords": [],
     "queries": [],
     "dependencies": {
-      "refines": [
-        "E.5"
-      ],
       "constrains": [
-        "E.4"
+        "Imports in the family architecture of E.4"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/16-e53-e53-unidirectional-dependency-between-fpf-families.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/17-e53-e53-unidirectional-dependency-between-fpf-families.md"
   },
   "E.5.4": {
     "title": "Cross-Disciplinary Bias Audit",
@@ -8866,32 +8849,22 @@
         "All Core patterns"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/17-e54-e54-crossdisciplinary-bias-audit.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/18-e54-e54-crossdisciplinary-bias-audit.md"
   },
   "E.6": {
     "title": "Didactic Architecture of the FPF Specification",
     "status": "Stable",
-    "keywords": [
-      "didactic",
-      "pedagogy",
-      "structure",
-      "narrative flow",
-      "on-ramp",
-      "learning"
-    ],
-    "queries": [
-      "How is the FPF specification structured for learning?",
-      "What is the 'On-Ramp first' principle?"
-    ],
+    "keywords": [],
+    "queries": [],
     "dependencies": {
       "builds_on": [
         "E.2 (P-2 Didactic Primacy)"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/18-e6-e6-didactic-architecture-of-the-fpf-specification.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/19-e6-e6-didactic-architecture-of-the-fpf-specification.md"
   },
   "E.7": {
-    "title": "Archetypal Grounding: Explain Rules of FPF Architectural Patterns through Cases",
+    "title": "Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule",
     "status": "Stable",
     "keywords": [],
     "queries": [],
@@ -8903,21 +8876,21 @@
         "All architectural patterns"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/19-e7-e7-archetypal-grounding-explain-rules-of-fpf-architectural-p.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/20-e7-e7-archetypal-grounding-show-how-a-practitioner-can-apply-an.md"
   },
   "E.8": {
     "title": "FPF Authoring Conventions & Style Guide",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/20-e8-e8-fpf-authoring-conventions-style-guide.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/21-e8-e8-fpf-authoring-conventions-style-guide.md"
   },
   "E.8.ML": {
     "title": "Construct a Pattern Language for Connected Methods",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/21-e8ml-e8ml-construct-a-pattern-language-for-connected-methods.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/22-e8ml-e8ml-construct-a-pattern-language-for-connected-methods.md"
   },
   "E.8.ECSPF": {
     "title": "Author an FPF Pattern from an Accepted Evaluation CharacteristicSpace Specification",
@@ -8940,14 +8913,14 @@
         "C.25"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/22-e8ecspf-e8ecspf-author-an-fpf-pattern-from-an-accepted-evaluation-ch.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/23-e8ecspf-e8ecspf-author-an-fpf-pattern-from-an-accepted-evaluation-ch.md"
   },
   "E.9": {
     "title": "Design-Rationale Record (DRR) for FPF Content Decisions",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/23-e9-e9-design-rationale-record-drr-for-fpf-content-decisions.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/24-e9-e9-design-rationale-record-drr-for-fpf-content-decisions.md"
   },
   "E.9.DA": {
     "title": "Evaluate a DRR for Its Declared Authoring Use (Decision-Adequacy CharacteristicSpace)",
@@ -8969,7 +8942,7 @@
         "F.19"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/24-e9da-e9da-evaluate-a-drr-for-its-declared-authoring-use-decision-.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/25-e9da-e9da-evaluate-a-drr-for-its-declared-authoring-use-decision-.md"
   },
   "E.10": {
     "title": "Unified Lexical Rules for FPF",
@@ -9010,7 +8983,7 @@
         "F.19"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/25-e10-e10-unified-lexical-rules-for-fpf.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/26-e10-e10-unified-lexical-rules-for-fpf.md"
   },
   "E.10.LRN": {
     "title": "Recover What “Learning” Means in This Claim",
@@ -9044,7 +9017,7 @@
         "creates no generic Learning result or UTS row"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/26-e10lrn-e10lrn-recover-what-learning-means-in-this-claim.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/27-e10lrn-e10lrn-recover-what-learning-means-in-this-claim.md"
   },
   "E.10.INT": {
     "title": "Recovering What Interest or Curiosity Means Here",
@@ -9060,7 +9033,7 @@
         "E.10 and E.10.ARCH"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/27-e10int-e10int-recovering-what-interest-or-curiosity-means-here.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/28-e10int-e10int-recovering-what-interest-or-curiosity-means-here.md"
   },
   "E.10.DEV": {
     "title": "Recovering What Development or Evolution Means in the Current Claim",
@@ -9090,7 +9063,7 @@
         "and direct holder or domain owners"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/28-e10dev-e10dev-recovering-what-development-or-evolution-means-in-the.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/29-e10dev-e10dev-recovering-what-development-or-evolution-means-in-the.md"
   },
   "E.10.MOVE": {
     "title": "Clarify Wording About Moves, Readiness and Trajectories",
@@ -9120,7 +9093,7 @@
         "G.11"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/29-e10move-e10move-clarify-wording-about-moves-readiness-and-trajectori.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/30-e10move-e10move-clarify-wording-about-moves-readiness-and-trajectori.md"
   },
   "E.10.ARCH": {
     "title": "Architecture for Recovering Ontological Meaning in Wording",
@@ -9180,7 +9153,7 @@
         "E.11"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/30-e10arch-e10arch-architecture-for-recovering-ontological-meaning-in-w.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/31-e10arch-e10arch-architecture-for-recovering-ontological-meaning-in-w.md"
   },
   "E.10.ROLE": {
     "title": "Recover What “Role” Means in This Claim",
@@ -9211,7 +9184,7 @@
         "F.19"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/31-e10role-e10role-recover-what-role-means-in-this-claim.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/32-e10role-e10role-recover-what-role-means-in-this-claim.md"
   },
   "E.10.P": {
     "title": "Conceptual Prefixes (policy & registry)",
@@ -9242,7 +9215,7 @@
         "B.1.2:4 for system aggregation and delimitation decisions"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/32-e10p-e10p-conceptual-prefixes-policy-registry.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/33-e10p-e10p-conceptual-prefixes-policy-registry.md"
   },
   "E.10.D1": {
     "title": "Recovering What “Context” Means in Use",
@@ -9279,7 +9252,7 @@
         "F.19"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/25-e10-e10-unified-lexical-rules-for-fpf.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/26-e10-e10-unified-lexical-rules-for-fpf.md"
   },
   "E.10.D2": {
     "title": "EntityOfConcern, Description Episteme, and Specification-Use Discipline",
@@ -9315,7 +9288,7 @@
         "F.15"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/25-e10-e10-unified-lexical-rules-for-fpf.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/26-e10-e10-unified-lexical-rules-for-fpf.md"
   },
   "E.11": {
     "title": "First-Practical Entry and Pattern-Use Discoverability Discipline",
@@ -9335,10 +9308,10 @@
         "G.11"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/35-e11-e11-first-practical-entry-and-pattern-use-discoverability-di.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/36-e11-e11-first-practical-entry-and-pattern-use-discoverability-di.md"
   },
   "E.11.PUA": {
-    "title": "Pattern Use in a Working Situation and First Useful Result",
+    "title": "Apply a Selected Pattern and Use Its Result in the Original Work",
     "status": "Stable",
     "keywords": [],
     "queries": [],
@@ -9357,7 +9330,7 @@
         "and every selected direct pattern"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/36-e11pua-e11pua-pattern-use-in-a-working-situation-and-first-useful-r.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/37-e11pua-e11pua-apply-a-selected-pattern-and-use-its-result-in-the-or.md"
   },
   "E.11.PUR": {
     "title": "Pattern-Use Applicability, Recommendation, and Coordination",
@@ -9379,7 +9352,7 @@
         "and direct decision patterns"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/37-e11pur-e11pur-pattern-use-applicability-recommendation-and-coordina.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/38-e11pur-e11pur-pattern-use-applicability-recommendation-and-coordina.md"
   },
   "E.11.PFP": {
     "title": "Framework Publication Form Profile for Markdown",
@@ -9397,7 +9370,7 @@
         "E.4.DPF and bounded LPF/DPF publication-form applications"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/38-e11pfp-e11pfp-framework-publication-form-profile-for-markdown.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/39-e11pfp-e11pfp-framework-publication-form-profile-for-markdown.md"
   },
   "E.11.DSG": {
     "title": "Architectural Reference",
@@ -9416,7 +9389,7 @@
         "and E.11.PUR"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/40-e11dsg-e11dsg-architectural-reference.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/41-e11dsg-e11dsg-architectural-reference.md"
   },
   "E.12": {
     "title": "Didactic Primacy & Cognitive Ergonomics",
@@ -9439,7 +9412,7 @@
         "E.2 (P-2)"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/41-e12-e12-didactic-primacy-cognitive-ergonomics.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/42-e12-e12-didactic-primacy-cognitive-ergonomics.md"
   },
   "E.13": {
     "title": "Pragmatic Utility and Proxy-to-Value Alignment",
@@ -9461,7 +9434,7 @@
         "E.2 (P-7)"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/42-e13-e13-pragmatic-utility-and-proxy-to-value-alignment.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/43-e13-e13-pragmatic-utility-and-proxy-to-value-alignment.md"
   },
   "E.14": {
     "title": "Human-Centric Working-Model: Readable Claims and Recoverable Assurance",
@@ -9480,7 +9453,7 @@
         "E.10"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/43-e14-e14-human-centric-working-model-readable-claims-and-recovera.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/44-e14-e14-human-centric-working-model-readable-claims-and-recovera.md"
   },
   "E.15": {
     "title": "Pattern Change, Edition Continuity, and Impact Analysis",
@@ -9512,7 +9485,7 @@
         "and landing preservation"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/44-e15-e15-pattern-change-edition-continuity-and-impact-analysis.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/45-e15-e15-pattern-change-edition-continuity-and-impact-analysis.md"
   },
   "E.16": {
     "title": "RoC‑Autonomy Budget & Enforcement",
@@ -9542,7 +9515,7 @@
         "G.9"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/45-e16-e16-rocautonomy-budget-enforcement.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/46-e16-e16-rocautonomy-budget-enforcement.md"
   },
   "E.17.0": {
     "title": "Viewpoint and View Recognition for Multi-View Describing",
@@ -9572,7 +9545,7 @@
         "and domain patterns that compare views"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/46-e170-e170-viewpoint-and-view-recognition-for-multi-view-describin.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/47-e170-e170-viewpoint-and-view-recognition-for-multi-view-describin.md"
   },
   "E.17.1": {
     "title": "Viewpoint Bundle Library — Reusable Viewpoint Reference Bundles",
@@ -9602,7 +9575,7 @@
         "and materialized domain-local viewpoint families"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/47-e171-e171-viewpoint-bundle-library-reusable-viewpoint-reference-b.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/48-e171-e171-viewpoint-bundle-library-reusable-viewpoint-reference-b.md"
   },
   "E.17.2": {
     "title": "TEVB — Project-local Typical Engineering Viewpoint Bundle Template for Holons",
@@ -9625,7 +9598,7 @@
         "E.24.PUB"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/48-e172-e172-tevb-project-local-typical-engineering-viewpoint-bundle.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/49-e172-e172-tevb-project-local-typical-engineering-viewpoint-bundle.md"
   },
   "E.17": {
     "title": "Multi‑View Publication Kit",
@@ -9658,7 +9631,7 @@
         "A.21"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/46-e170-e170-viewpoint-and-view-recognition-for-multi-view-describin.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/47-e170-e170-viewpoint-and-view-recognition-for-multi-view-describin.md"
   },
   "E.17.EFP": {
     "title": "ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces",
@@ -9695,28 +9668,28 @@
         "A.21"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/50-e17efp-e17efp-explanationfaithfulnessprofile-explanation-use-discip.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/51-e17efp-e17efp-explanationfaithfulnessprofile-explanation-use-discip.md"
   },
   "E.17.ID.CR": {
     "title": "Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/51-e17id-e17idcr-compare-sources-within-a-shared-review-frame-compara.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/52-e17id-e17idcr-compare-sources-within-a-shared-review-frame-compara.md"
   },
   "E.17.AUD": {
     "title": "Keep a Publication Unit Stable (PublicationUnit Stability Discipline)",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/52-e17aud-e17aud-keep-a-publication-unit-stable-publicationunit-stabil.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/53-e17aud-e17aud-keep-a-publication-unit-stable-publicationunit-stabil.md"
   },
   "E.17.AUD.LHR": {
     "title": "Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)",
     "status": "Stable",
     "keywords": [],
     "queries": [],
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/52-e17aud-e17aud-keep-a-publication-unit-stable-publicationunit-stabil.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/53-e17aud-e17aud-keep-a-publication-unit-stable-publicationunit-stabil.md"
   },
   "E.17.AUD.OOTD": {
     "title": "Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)",
@@ -9746,7 +9719,7 @@
         "A.21"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/52-e17aud-e17aud-keep-a-publication-unit-stable-publicationunit-stabil.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/53-e17aud-e17aud-keep-a-publication-unit-stable-publicationunit-stabil.md"
   },
   "E.18": {
     "title": "Transformation Flow Structure",
@@ -9784,7 +9757,7 @@
         "C.30.TFS-REL"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/55-e18-e18-transformation-flow-structure.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/56-e18-e18-transformation-flow-structure.md"
   },
   "E.18.1": {
     "title": "P2W Problem-to-Work Carry-Through",
@@ -9809,7 +9782,7 @@
         "and every continuing direct pattern"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/56-e181-e181-p2w-problem-to-work-carry-through.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/57-e181-e181-p2w-problem-to-work-carry-through.md"
   },
   "E.18.2": {
     "title": "Transformation Flow Mathematical Description",
@@ -9840,7 +9813,7 @@
         "E.18.3"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/57-e182-e182-transformation-flow-mathematical-description.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/58-e182-e182-transformation-flow-mathematical-description.md"
   },
   "E.18.3": {
     "title": "Constraint-Governed Transformation-Flow Unfolding Structure",
@@ -9866,7 +9839,7 @@
         "G.11"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/58-e183-e183-constraint-governed-transformation-flow-unfolding-struc.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/59-e183-e183-constraint-governed-transformation-flow-unfolding-struc.md"
   },
   "E.18.NET": {
     "title": "Network of Transformation-Flow Structures",
@@ -9903,7 +9876,7 @@
         "C.29"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/59-e18net-e18net-network-of-transformation-flow-structures.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/60-e18net-e18net-network-of-transformation-flow-structures.md"
   },
   "E.19": {
     "title": "Pattern Quality Gates: Review and Refresh Profiles",
@@ -9928,7 +9901,7 @@
         "A.15.1"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/60-e19-e19-pattern-quality-gates-review-and-refresh-profiles.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/61-e19-e19-pattern-quality-gates-review-and-refresh-profiles.md"
   },
   "E.20": {
     "title": "Mechanism Introduction Protocol: Introduce or Revise FPF Mechanisms (MIP)",
@@ -9978,7 +9951,7 @@
         "or citeable tokens"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/61-e20-e20-mechanism-introduction-protocol-introduce-or-revise-fpf-.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/62-e20-e20-mechanism-introduction-protocol-introduce-or-revise-fpf-.md"
   },
   "E.21": {
     "title": "FPF Pattern-Quality Evaluation CharacteristicSpace",
@@ -10007,7 +9980,7 @@
         "E.11"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/62-e21-e21-fpf-pattern-quality-evaluation-characteristicspace.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/63-e21-e21-fpf-pattern-quality-evaluation-characteristicspace.md"
   },
   "E.22": {
     "title": "Improvement-Oriented Quality Evaluation Question Framing",
@@ -10032,7 +10005,7 @@
         "G.11"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/63-e22-e22-improvement-oriented-quality-evaluation-question-framing.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/64-e22-e22-improvement-oriented-quality-evaluation-question-framing.md"
   },
   "E.23": {
     "title": "Quality Improvement Loop Method",
@@ -10055,7 +10028,7 @@
         "G.11"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/64-e23-e23-quality-improvement-loop-method.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/65-e23-e23-quality-improvement-loop-method.md"
   },
   "E.23.CDI": {
     "title": "Developing Capability for a Named Work Family",
@@ -10079,7 +10052,7 @@
         "C.36"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/65-e23cdi-e23cdi-developing-capability-for-a-named-work-family.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/66-e23cdi-e23cdi-developing-capability-for-a-named-work-family.md"
   },
   "E.23.CAE": {
     "title": "Capability Access and Expression Differential Probe",
@@ -10105,7 +10078,7 @@
         "and holder-specific practices"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/66-e23cae-e23cae-capability-access-and-expression-differential-probe.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/67-e23cae-e23cae-capability-access-and-expression-differential-probe.md"
   },
   "E.24": {
     "title": "U.Ontic and Ontic Introduction Discipline",
@@ -10131,7 +10104,7 @@
         "C.29"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/67-e24-e24-uontic-and-ontic-introduction-discipline.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/68-e24-e24-uontic-and-ontic-introduction-discipline.md"
   },
   "E.24.CD": {
     "title": "Ontic Candidate Detection and First-Use Disposition",
@@ -10180,7 +10153,7 @@
         "F.19"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/68-e24cd-e24cd-ontic-candidate-detection-and-first-use-disposition.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/69-e24cd-e24cd-ontic-candidate-detection-and-first-use-disposition.md"
   },
   "E.24.PUB": {
     "title": "Episteme Publication: Availability, Form and Carrier",
@@ -10203,7 +10176,7 @@
         "E.9.DA"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/69-e24pub-e24pub-episteme-publication-availability-form-and-carrier.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/70-e24pub-e24pub-episteme-publication-availability-form-and-carrier.md"
   },
   "E.24.UK": {
     "title": "U-kind Admission and Ontic Settlement",
@@ -10224,7 +10197,7 @@
         "E.10"
       ]
     },
-    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/70-e24uk-e24uk-u-kind-admission-and-ontic-settlement.md"
+    "file": "sections/11-part-e-the-fpf-constitution-and-authoring-guides/71-e24uk-e24uk-u-kind-admission-and-ontic-settlement.md"
   },
   "F.0.1": {
     "title": "Source-Local Meaning Recovery",
@@ -10238,7 +10211,7 @@
       "actual cross-local relation"
     ],
     "queries": [
-      "What does this exact source mean here?",
+      "What does this source mean here, and what does that let its recipient conclude or do?",
       "Does one source-local statement already answer the question?",
       "When does later reuse need an F.17 cell or an actual F.9 relation?"
     ],
@@ -10682,7 +10655,7 @@
       "interpretation rule"
     ],
     "queries": [
-      "What does this status assert about this target, under which rule and window?",
+      "What does the recipient need to establish or decide from this status, for which subject, relation or combination, under what rule and window?",
       "Can this evidence, standard or requirement status be used for the other question?",
       "Which domain result, evaluation or permission must be established separately?"
     ],
@@ -10707,7 +10680,7 @@
       "performed-Work attribution"
     ],
     "queries": [
-      "Which way, description, Work occurrence, or output does this sentence concern?",
+      "Which method, actual work, descriptions and outputs matter for the conclusion about the whole, and how do their contributions fit?",
       "Which direct relation connects them?",
       "What evidence supports the Work or outcome claim?"
     ],
@@ -10743,7 +10716,7 @@
     ],
     "queries": [
       "Which exact promise and delivery Work are judged?",
-      "Do the observations measure the promised characteristic directly, or is a separately defined indicator relation needed?",
+      "Does an established delivery, a qualitative judgement, a bound or a measurement answer what the recipient was promised?",
       "Which inputs and acceptance rule support the result on its declared scale?",
       "When does the receiving use need the evaluation-Work or exact-application account?",
       "Which evidence use and status rule justify the report?"
@@ -10783,7 +10756,7 @@
     "queries": [
       "How do I rename or retire a label while keeping older texts interpretable?",
       "Does only the wording change, or does the later meaning need a subject-governed revision?",
-      "Which legacy alias helps readers recover the present name?"
+      "Which earlier uses can be identified after a split, and which remain ambiguous?"
     ],
     "dependencies": {
       "builds_on": [
@@ -10809,7 +10782,7 @@
     ],
     "queries": [
       "Does this proposed system-role or status name identify a distinct governed value?",
-      "Is the apparent new name only a bundle, suffix variant, assignment, permission, status, or evidence-use shortcut?",
+      "Does the reader need the parts separately, a relation between them, or a status of their organized whole?",
       "Should the candidate stop, reuse, or proceed to mint-or-reuse review?"
     ],
     "dependencies": {
@@ -10847,7 +10820,7 @@
       "result reuse"
     ],
     "queries": [
-      "Do these already recovered names, cells, rows and relations conform for this receiving use?",
+      "Which names, cells, rows and relations must this use cover, and do they conform?",
       "Which changed member and dependent results need rechecking?",
       "Which failed subject claim must be repaired before the use can proceed?"
     ],
@@ -10871,19 +10844,17 @@
     "status": "Stable",
     "keywords": [
       "working situation",
-      "practical gain",
-      "actual values",
+      "general method",
+      "case values",
+      "joint conclusion",
       "direct relations",
-      "exact sources",
       "evidence",
-      "optional cell",
-      "optional comparison table",
-      "boundary"
+      "scope"
     ],
     "queries": [
-      "What one claim changes practice here?",
-      "Which actual values and relations make it true or false?",
-      "Can a cold reader replay the evidence and limits without treating layout as proof?"
+      "How do I choose an example that makes the required method intelligible and preserves the work the reader must learn to do?",
+      "Which operation carries to a changed case?",
+      "What joins the results if the example spans several pages?"
     ],
     "dependencies": {
       "builds_on": [
@@ -10922,7 +10893,7 @@
         "A.22.CGUS",
         "E.10.MOVE",
         "E.11",
-        "and E.24.PUB for separate publication and availability"
+        "and E.24.PUB for publication and availability"
       ]
     },
     "file": "sections/12-part-f-the-unification-suite-u-suite-concept-sets-sensecells/22-f17-f17-make-a-settled-naming-decision-recoverable-for-reuse-uni.md"
@@ -11006,7 +10977,7 @@
       "core linkage"
     ],
     "queries": [
-      "Where is a shared Part G rule or default defined?",
+      "What work does the recipient need and which obligations apply to its subjects and dependencies?",
       "Which canonical refresh trigger describes this change?",
       "How do I retain existing public identifiers when consolidating definitions?"
     ],
@@ -11085,7 +11056,7 @@
     ],
     "queries": [
       "How do I author a reusable CG-Frame generator kit?",
-      "What belongs in the six-card chassis M1-M6?",
+      "Which choices can the kit settle and which require information from the next commission?",
       "How do G.2 harvesting, G.5 set-return selection, G.10 shipping, and G.11 refresh connect without becoming one method spec?"
     ],
     "dependencies": {
@@ -11117,7 +11088,7 @@
       "palette-first"
     ],
     "queries": [
-      "How does FPF harvest and synthesize SoTA for a CG-Frame?",
+      "Which sources can support the receiving question about the methods, their use or their joint contribution?",
       "When is TraditionAtlasView lawful and when is palette-first or thinner interpretation enough?",
       "How do competing Traditions stay plural while bridgeable and refreshable?",
       "What can I return when the available corpus fails a coverage criterion?"
@@ -11166,7 +11137,7 @@
       "RSCRTriggerKindId"
     ],
     "queries": [
-      "How do I author CHR packs (typed characteristics and scales) for a CG-Frame?",
+      "How do I choose the bearer, characteristic and scale that distinguish the outcomes that matter to the recipient?",
       "How to keep measurement lawful (CSLC) and refreshable (RSCR)?"
     ],
     "dependencies": {
@@ -11215,7 +11186,7 @@
       "no hidden scalar winner"
     ],
     "queries": [
-      "How does FPF dispatch among rival method families without hidden scalarization?",
+      "What makes methods candidates for this decision, and how does a selector use that family without hidden scalarization?",
       "How do I state a Shortlist or RankedShortlist?",
       "How do I declare already selected framework editions for joint use without treating them as Methods?",
       "When does G.5 begin after C.11 choice, C.19 pool policy, or C.24 planning?"
@@ -11259,7 +11230,7 @@
     ],
     "queries": [
       "When do several downstream consumers need one shared addressable provenance path rather than a local A.10 account?",
-      "How do I cite exact objects and already obtaining direct relations without letting graph nodes, edges, or ledger rows create facts?",
+      "Which grounds and relations support the whole conclusion, including the use of several contributions together?",
       "Which paths, slices, node projections or relation-edge projections are affected when a source, relation, edition, window, bridge, currentness result, or reliance boundary changes?"
     ],
     "dependencies": {
@@ -11322,7 +11293,7 @@
       "RSCRTriggerKindId"
     ],
     "queries": [
-      "How to calibrate cross-Tradition bridges in Part G?",
+      "Which distinction does the recipient need, and how far does the correspondence between traditions preserve it?",
       "What is BCT and how is it used?",
       "How do Bridge Sentinels trigger RSCR?"
     ],
@@ -11340,11 +11311,8 @@
         "E.10",
         "C.21"
       ],
-      "prerequisite_for": [
-        "G.5"
-      ],
       "used_by": [
-        "G.9–G.12"
+        "G.5 and G.9–G.12 when their receiving use relies on a calibrated correspondence"
       ]
     },
     "file": "sections/13-part-g-discipline-sota-patterns-kit/09-g7-g7-crosstradition-bridge-calibration-kit-bridgematrix-bridge.md"
@@ -11358,19 +11326,17 @@
       "adaptation parity",
       "freshness windows",
       "comparator pins",
-      "selected-set outcomes"
+      "pairwise relations",
+      "selection when commissioned"
     ],
     "queries": [
-      "How does FPF run reproducible parity with explicit pins and windows?",
+      "What should be compared for this decision, what belongs inside each alternative, and what must remain the same for a reproducible comparison?",
       "How do adaptation-speed and specialization claims become lawful parity questions?"
     ],
     "dependencies": {
       "builds_on": [
         "G.Core",
-        "G.5",
-        "G.6",
-        "G.4",
-        "F.15"
+        "G.6 and F.15"
       ],
       "coordinates_with": [
         "C.27 when parity compares rate-change",
@@ -11405,7 +11371,7 @@
       "no semantic respecification"
     ],
     "queries": [
-      "How can I publish a SoTA pack while keeping the source definitions and their governing patterns traceable?",
+      "Which results, rules and sources must reach the recipient to replay a comparison or decide a new case?",
       "What is SoTA-Pack(Core) as a pack rather than a kit or suite?",
       "How do AuditPins, MOOManifest, path citations, and crossing bundles support replay and refresh?"
     ],
@@ -11481,7 +11447,7 @@
       "selective refresh"
     ],
     "queries": [
-      "How can I arrange exact discipline-health results across windows without losing their comparison basis?",
+      "Which coordinate results and windows distinguish the changes in the discipline that matter for the intended judgement?",
       "When is a local dashboard view sufficient?",
       "How do I publish or refresh a view when a receiving use needs it?"
     ],
@@ -11529,7 +11495,7 @@
     ],
     "queries": [
       "How does FPF integrate external scholarly indexes into Part G?",
-      "How do I derive a needed claim or feature from external fields and source definitions, or identify the exact missing transformation?",
+      "What do the source definitions and the mapping establish for this record, and where else is the derivation valid?",
       "How to make interop refreshable with RSCR trigger kinds and edition pins?"
     ],
     "dependencies": {

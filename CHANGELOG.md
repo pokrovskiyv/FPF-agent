@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026-12-01
+
+### What's New
+- The searchable spec grew to **142,713 lines** (445 sections, 405 indexed patterns) — five new ways to handle problems involving models, examples and wording.
+- **New: compare a detailed and a simplified version of a model** — check whether adding or removing detail still supports the conclusions you rely on, so you notice when a "simpler" version quietly drops a premise or a "more detailed" one contradicts an earlier commitment.
+- **New: hand over a set of related models** — when a decision depends on several diagrams, estimates or specs together, work out which ones the next person needs, how they connect, and what reading conventions they must know to actually answer the question.
+- **New: choose the right level of detail for the task** — decide how far to zoom in on parts or out to the whole, and which differences a model must keep, starting from what the person receiving it has to decide or do.
+- **New: fix advice that only works for its own example** — spot the step where a guide or recommendation silently made a choice the reader was supposed to make, and repair it so the reasoning holds in other situations too.
+- **New: sort out what a notation, code or wording means** — useful when people agree on the written text but disagree on what it refers to or what operation it specifies (e.g., reused equipment codes, two specifications in different notations).
+- **Clearer guidance on applying a chosen approach** — "how do I use this and when do I stop" now centres on getting the result your original work needs, and the guidance on picking examples focuses on showing readers how to apply a rule to their own case.
+- **Domain frameworks refreshed across the board** — Management, Engineering, Foundational Thinking and Human Capability frameworks were revised to keep the original question in view from request to delivery, with sharper guidance on contribution and attribution, architecture decisions, service commitments and model levels.
+- All section indexes and the quick glossary were refreshed with plain-language summaries for the new material.
+
+### All Changes
+- **chore**: sync upstream + rebuild + AI-enhanced indexes (v0.18.0)
+
+
 ## 2026-11-19
 
 ### What's New

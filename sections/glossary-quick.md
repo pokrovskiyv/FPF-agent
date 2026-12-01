@@ -7,18 +7,17 @@ Auto-generated from metadata.json. Maps core terms to their primary pattern.
 | evidence | A.3.4.P | something that supports or backs up a claim |
 | system-role kind | A.2 | the category of role something plays in a system |
 | method | A.3.4.P | a specific way of doing or approaching something |
+| scope | A.13 | the boundary of what something applies to or covers |
 | edition pins | G.0 | markers that lock down which version is being compared |
 | currentness | A.2.2 | whether something is still up-to-date and applicable |
 | provenance | A.2.4 | the trail showing where information or evidence came from |
 | dated Work | A.6.C | work that has a specific time stamp or version attached |
-| scope | A.13 | the boundary of what something applies to or covers |
 | source return | C.30.AD | going back to the original source to verify a claim |
 | RSCRTriggerKindId | G.0 | an identifier for what event type triggers a re-check |
 | TypedSetViews | A.0 | ways of viewing a collection where items have distinct types |
 | assignment | A.2 | the pairing of a system to a specific role in a context |
 | ambiguous role wording | A.2 | language that makes it unclear who does what |
 | `performedUnderAssignment` | A.2.1 | work done within a declared role in a specific context |
-| boundary | A.3.4.P | the line separating what is inside from what is outside |
 | work | A.3.4.P | the actual activity or effort done by a performer |
 | representation | A.3.4.P | a document or model that stands in for the real thing |
 | publication face | A.6 | the outward-facing version others interact with |
@@ -27,12 +26,10 @@ Auto-generated from metadata.json. Maps core terms to their primary pattern.
 | planned baseline | A.6.7 | the reference state against which progress is measured |
 | direct relation | A.10 | a link between a claim and its supporting evidence |
 | working situation | A.13 | the specific context and conditions someone operates in |
-| window | A.13 | the time or scope range within which something is valid |
 | reopen | A.16 | reactivating a closed decision or term for further revision |
 | loss | A.16.0 | meaning that disappears when something is moved or reused |
 | characteristic | A.17 | a named, measurable property of something |
 | scale order | A.17 | the ordering that defines how values on a scale relate |
-| refresh | B.3.4 | updating evidence or knowledge that has become outdated |
 | source-local meaning | B.5.3 | what a term means within one source, not universally |
 | uncertainty | C.11.CRC | the degree to which an outcome or value is not yet known |
 | model | C.16 | a simplified representation used to reason about something |
@@ -50,7 +47,10 @@ Auto-generated from metadata.json. Maps core terms to their primary pattern.
 | selected structure | A.2.7 | the chosen arrangement of relationships among roles |
 | enacted Method | A.2.9 | a method that is actively being carried out |
 | same obtaining assignment | A.2.9 | assignments that hold under the same conditions |
-| evidence carrier | A.2.9 | the artifact or object that carries and delivers evidence |
 | method-description membership | A.3.2 | which method description a method belongs to |
 | constraints | A.3.3 | conditions or limits that must not be violated |
 | calibration | A.3.3 | adjusting measurements or comparisons to a shared reference |
+| actual subject facts | A.3.4 | what really happened to the thing being changed, as opposed to plans or reports |
+| boundary | A.3.4.P | the line separating what is inside from what is outside |
+| publication | A.3.4.P | the written or shared form of a result, kept apart from the result itself |
+| atomic L/A/D/E claims | A.6 | single statements sorted as a rule, an entry condition, a duty, or a fact |

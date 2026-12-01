@@ -1,6 +1,6 @@
 # Cross-References into 12-part-f-the-unification-suite-u-suite-concept-sets-sensecells
 
-Patterns in other Parts that reference patterns in this directory (181 refs).
+Patterns in other Parts that reference patterns in this directory (180 refs).
 
 ## From 05-part-a-kernel-architecture-cluster
 
@@ -216,4 +216,3 @@ Patterns in other Parts that reference patterns in this directory (181 refs).
 | G.7 | builds_on | F.9 |
 | G.7 | builds_on | F.3 |
 | G.7 | builds_on | F.7 |
-| G.9 | builds_on | F.15 |
